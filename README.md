@@ -2,7 +2,7 @@
 
 Exploratory Data Analysis (EDA), data cleaning, categorical feature encoding, and Logistic Regression classification on the Titanic passenger dataset (`titanic.csv`) to predict passenger survival.
 
-> **Note:** The original `.ipynb` file was lost, so [`titanic_survival_analysis.ipynb`](./titanic_survival_analysis.ipynb) was reconstructed cell-by-cell from the original PDF export (*Surviving Passengers on Titanic Ship - Analytics*, May 2021). All charts below are cropped directly from the original PDF output.
+> **Note:** The original `.ipynb` file was lost, so [`titanic_survival_analysis.ipynb`](./titanic_survival_analysis.ipynb) was reconstructed cell-by-cell from the original PDF export ([`Surviving Passengers on Titanic Ship - Analytics.pdf`](./Surviving%20Passengers%20on%20Titanic%20Ship%20-%20Analytics.pdf), May 2021). All charts below are cropped directly from the original PDF output.
 
 ## Dataset Overview
 
